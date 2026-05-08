@@ -1,0 +1,63 @@
+//let liste=["ali","veli","selin"];
+//liste.map((Eleman,index)=>{console.log(Eleman,index)});
+//let liste=["ali","veli","selin"];
+//let yeni=liste.filter((eleman=>eleman!=="ali"));
+//console.log(yeni);
+//let liste=["ali","veli","ziya"];silme
+//let yeni=liste.filter((_,i)=>i!==1);
+//console.log(yeni);
+//let liste=["ali","mehmet","selin"];değiştirdim
+   // let yeni=liste.map((Eleman,i)=>{
+        //if(i==0)
+        //{
+         //   return "büşra";
+       // }
+      //  else{
+           // return Eleman;
+       // }
+    //})
+   //console.log(yeni);
+/*let liste=["a","b","c"];
+
+    let yeni=liste.map((eleman,i)=>{
+      if(i==1)
+      {
+        return "x";
+      }
+      else{
+        return eleman;
+      }
+    }
+        
+    ) 
+    console.log(yeni);*/
+    //düzenle seçer kaydet değiştirir.
+    /*const duzenle=(ındex=>
+    {
+        setSeçilenIndex(index);
+        setYazi(liste[index]);
+    }
+    )
+    const kaydet=(index=>
+    {
+        let yeni=liste.map((Eleman,i)=>//liste nap kaydeder
+        {
+         if(i==secilenİndex)
+         {
+            return yazi;
+         }
+         else{
+            return Eleman;
+         }
+        
+         
+        }
+        
+     ) } )
+     setYazi(liste[index]);*/
+   let liste=["a","b","c"];
+   let yeni=liste.map((eleman,index)=>{
+      console.log(eleman,index);
+   })
+   
+
