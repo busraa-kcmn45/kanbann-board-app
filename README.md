@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Note
 In this project, I mainly focused on the frontend side of the application.
 # Excalibur Kanban Board
@@ -41,3 +42,7 @@ During this project, I improved myself in the following topics:
 This project is a Kanban Board application that I developed to manage tasks through different stages.
 Tasks progress through columns such as Backlog, To Do, In Progress, and Done. Users can visually track task progress by dragging and dropping cards between columns.
 In addition, a card color changing feature was added so that users can more easily distinguish cards and choose their own preferred colors.
+=======
+# kanbann-board-app
+Kanban board application built with Next.js and TypeScript
+>>>>>>> b742854021d5ec820a678ab27abdbbb693d4de90
